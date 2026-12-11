@@ -32,16 +32,4 @@ Create a `.env` file containing `GOOGLE_API_KEY=your_key`, then run:
 python assistant.py
 ```
 
-Groq:
-
-```bash
-pip install -r requirements_groq.txt
-```
-
-Add `GROQ_API_KEY=your_key` to `.env`, then run:
-
-```bash
-python assistant_groq.py
-```
-
 Type `exit` to quit.
